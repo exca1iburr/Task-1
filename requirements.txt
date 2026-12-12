@@ -1,0 +1,7 @@
+# Core terminal chatbot uses Python standard library only.
+# Optional Flask API dependencies:
+Flask>=3.0.0
+Flask-Cors>=4.0.0
+
+# Optional test runner (built-in unittest also works):
+pytest>=8.0.0

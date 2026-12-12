@@ -1,0 +1,182 @@
+{
+  "goodbye": {
+    "priority": 100,
+    "description": "End the conversation politely.",
+    "patterns": [
+      "^bye$",
+      "\\bbye\\b",
+      "\\bgoodbye\\b",
+      "\\bsee you\\b",
+      "\\bfarewell\\b",
+      "\\btake care\\b"
+    ],
+    "responses": [
+      "Goodbye! Have a great day.",
+      "See you later! Take care."
+    ]
+  },
+  "reset": {
+    "priority": 95,
+    "description": "Clear short-term conversation state.",
+    "patterns": [
+      "^reset$",
+      "^clear$",
+      "^restart$",
+      "\\bstart over\\b",
+      "\\breset chat\\b",
+      "\\bclear history\\b"
+    ],
+    "responses": [
+      "Conversation context has been reset. How can I help you now?"
+    ]
+  },
+  "time": {
+    "priority": 81,
+    "description": "Report the current local system time.",
+    "patterns": [
+      "^time$",
+      "\\bwhat time is it\\b",
+      "\\bcurrent time\\b",
+      "\\btell me the time\\b",
+      "\\bwhat(?:'s| is) the time\\b"
+    ],
+    "responses": [
+      "The current time is {time}.",
+      "Right now it is {time}."
+    ]
+  },
+  "date": {
+    "priority": 80,
+    "description": "Report the current local system date.",
+    "patterns": [
+      "^date$",
+      "\\bwhat(?:'s| is)? today(?:'s)? date\\b",
+      "\\bcurrent date\\b",
+      "\\btoday(?:'s)? date\\b",
+      "\\bwhat day is it\\b",
+      "\\bwhat is the date\\b"
+    ],
+    "responses": [
+      "Today's date is {date}.",
+      "The current date is {date}."
+    ]
+  },
+  "live_data": {
+    "priority": 75,
+    "description": "Politely explain lack of live internet or external data access.",
+    "patterns": [
+      "\\bweather\\b",
+      "\\bforecast\\b",
+      "\\btemperature\\b",
+      "\\blatest news\\b",
+      "\\bnews\\b",
+      "\\bstock(?:s)?\\b"
+    ],
+    "responses": [
+      "I am an offline rule-based chatbot and do not have access to live data such as weather, news, or stock prices."
+    ]
+  },
+  "joke": {
+    "priority": 60,
+    "description": "Share a predefined programming or tech joke.",
+    "patterns": [
+      "^joke$",
+      "\\btell me a joke\\b",
+      "\\bmake me laugh\\b",
+      "\\banother joke\\b",
+      "\\bhear a joke\\b"
+    ],
+    "responses": [
+      "Why did the computer go to the doctor? It caught a virus! Would you like another joke?",
+      "Why do programmers prefer dark mode? Because light attracts bugs! Would you like another joke?",
+      "What do you call 8 hobbits? A hobbyte! Would you like another joke?"
+    ]
+  },
+  "help": {
+    "priority": 55,
+    "description": "List supported topics and commands.",
+    "patterns": [
+      "^help$",
+      "\\bhelp me\\b",
+      "\\bwhat can you do\\b",
+      "\\bcapabilities\\b",
+      "\\bsupported intents\\b",
+      "\\bcommands\\b"
+    ],
+    "responses": [
+      "I am a rule-based chatbot with predefined responses. You can greet me, ask who I am, ask for the current time or date, ask for a joke, type 'reset' to clear context, or type 'bye' to exit."
+    ]
+  },
+  "bot_identity": {
+    "priority": 50,
+    "description": "Explain what the chatbot is and how it works.",
+    "patterns": [
+      "\\bwho are you\\b",
+      "\\bwhat are you\\b",
+      "\\byour name\\b",
+      "\\bare you (?:a |an )?(?:bot|robot|human|ai)\\b"
+    ],
+    "responses": [
+      "I am a rule-based chatbot built with Python and regular expressions. I match predefined patterns rather than using generative AI."
+    ]
+  },
+  "how_are_you": {
+    "priority": 40,
+    "description": "Respond to casual well-being questions.",
+    "patterns": [
+      "\\bhow are you\\b",
+      "\\bhow(?:'s| is) it going\\b",
+      "\\bhow are things\\b",
+      "\\bhow do you do\\b"
+    ],
+    "responses": [
+      "I'm running smoothly and ready to help! Type 'help' to see what I can respond to.",
+      "Doing great—all pattern rules are loaded! How can I assist you?"
+    ]
+  },
+  "thanks": {
+    "priority": 20,
+    "description": "Acknowledge gratitude.",
+    "patterns": [
+      "^thanks$",
+      "\\bthanks\\b",
+      "\\bthank you\\b",
+      "\\bappreciate it\\b",
+      "\\bthx\\b"
+    ],
+    "responses": [
+      "You're welcome!",
+      "Happy to help!",
+      "Anytime!"
+    ]
+  },
+  "greeting": {
+    "priority": 10,
+    "description": "Respond to greetings.",
+    "patterns": [
+      "^hi$",
+      "^hello$",
+      "^hey$",
+      "\\bhi\\b",
+      "\\bhello\\b",
+      "\\bhey\\b",
+      "\\bgood morning\\b",
+      "\\bgood afternoon\\b",
+      "\\bgood evening\\b"
+    ],
+    "responses": [
+      "Hello! How can I help you today?",
+      "Hey there! What can I do for you?",
+      "Hi! Type 'help' to see what I can do."
+    ]
+  },
+  "fallback": {
+    "priority": 0,
+    "description": "Default response when no predefined pattern matches.",
+    "patterns": [],
+    "responses": [
+      "I'm sorry, I only understand predefined rules and didn't recognize that. Type 'help' to see what I can respond to.",
+      "I couldn't match your message to any of my configured rules. Try asking for 'help', the 'time', 'date', or a 'joke'."
+    ]
+  }
+}
